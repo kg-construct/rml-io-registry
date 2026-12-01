@@ -2,9 +2,9 @@
 
 **Title**: Missing XML value
 
-**Description**: Handle missing XML value in rml:reference
+**Description**: Tests that a reference to a missing XML element gives no value (NULL), so its term map generates no term
 
-**Error expected?** Yes
+**Error expected?** No
 
 **Input**
 ```
@@ -41,6 +41,11 @@
   rml:subjectMap [
       rml:template "http://example.com/{Name}"
     ] .
+
+```
+
+**Output**
+```
 
 ```
 

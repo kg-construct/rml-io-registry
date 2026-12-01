@@ -2,9 +2,9 @@
 
 **Title**: Missing CSV column
 
-**Description**: Handle missing CSV column in rml:reference
+**Description**: Tests that a reference to a missing CSV column gives no value (NULL), so its term map generates no term
 
-**Error expected?** Yes
+**Error expected?** No
 
 **Input**
 ```
@@ -35,6 +35,11 @@ Venus
   rml:subjectMap [
       rml:template "http://example.com/{Name}"
     ] .
+
+```
+
+**Output**
+```
 
 ```
 
