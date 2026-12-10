@@ -8,7 +8,7 @@ RMLIOREGTC0005c,PostgreSQL NULL,Handle PostgreSQL NULL value,json,mapping.ttl,ap
 RMLIOREGTC0006q,SQLServer: Named column in logical table,Test a logical table named column.,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0012e,CSVW comment,Ignore lines with comment prefix ,json,mapping.ttl,text/csv,,,application/n-quads,,,student.csv,,,output.nq,,,false
 RMLIOREGTC0004j,"MySQL: Two columns mapping, duplicate column name in SELECT",Tests the presence of duplicate column names in the SELECT list of the SQL query,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
-RMLIOREGTC0003b,Missing XML value,Handle missing XML value in rml:reference,json,mapping.ttl,application/xml,,,,,,student.xml,,,,,,true
+RMLIOREGTC0003b,Missing XML value,"Tests that a reference to a missing XML element gives no value (NULL), so its term map generates no term",json,mapping.ttl,application/xml,,,application/n-quads,,,student.xml,,,output.nq,,,false
 RMLIOREGTC0005b,Missing PostgreSQL column,Handle missing PostgreSQL column in rml:reference,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0012c,CSVW delimiter,Use tab as delimiter for CSV file,json,mapping.ttl,text/csv,,,application/n-quads,,,student.csv,,,output.nq,,,false
 RMLIOREGTC0004a,Access MySQL database and column,Access a MySQL database with D2RQ,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
@@ -53,7 +53,7 @@ RMLIOREGTC0005t,PostgreSQL: Default mapping,Tests the generation of a default ma
 RMLIOREGTC0005n,"PostgreSQL: Three columns mapping, concatenation of columns, by using a rml:SQL2008Query to produce literal","Tests: (1) three column mapping; and (2) concatenation of columns to produce literal, by using a rml:SQL2008Query",json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0007a,Access JSON file as DCAT Dataset,Access a JSON file via IRI with DCAT Dataset,json,mapping.ttl,application/json,,,application/n-quads,,,Friends.json,,,output.nq,,,false
 RMLIOREGTC0005a,Access PostgreSQL database and column,Access a PostgreSQL database with D2RQ,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
-RMLIOREGTC0001b,Missing CSV column,Handle missing CSV column in rml:reference,json,mapping.ttl,text/csv,,,,,,student.csv,,,,,,true
+RMLIOREGTC0001b,Missing CSV column,"Tests that a reference to a missing CSV column gives no value (NULL), so its term map generates no term",json,mapping.ttl,text/csv,,,application/n-quads,,,student.csv,,,output.nq,,,false
 RMLIOREGTC0003a,Access XML file and XML value,Access XML file in a RML Logical Source,json,mapping.ttl,application/xml,,,application/n-quads,,,student.xml,,,output.nq,,,false
 RMLIOREGTC0004c,MySQL NULL,Handle MySQL NULL value,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0004h,"MySQL: Two columns mapping, delimited identifiers referenced as regular identifiers","Tests the presence of delimited identifiers referenced as regular identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
@@ -84,7 +84,7 @@ RMLIOREGTC0006z,"SQLServer: Table with datatypes, binary column",Tests the rml:t
 RMLIOREGTC0004f,"MySQL: Two columns mapping, generation of a BlankNode subject by using a SQL Query that concatenates two columns","Tests (1) two column mapping, no primary key; (2) generation of a BlankNode subject by using a SQL Query that concatenates two columns; (3) one column to one property",json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0005q,PostgreSQL: Named column in logical table,Test a logical table named column.,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0003d,XML Namespace,Handle XML namespaces in expressions,json,mapping.ttl,application/xml,,,application/n-quads,,,student.xml,,,output.nq,,,false
-RMLIOREGTC0002b,Missing JSON value,Handle missing JSON value in rml:reference,json,mapping.ttl,application/json,,,,,,student.json,,,,,,true
+RMLIOREGTC0002b,Missing JSON value,"Tests that a reference to a missing JSON key gives no value (NULL), so its term map generates no term",json,mapping.ttl,application/json,,,application/n-quads,,,student.json,,,output.nq,,,false
 RMLIOREGTC0004e,MySQL query invalid,Handle invalid SQL query for MySQL,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0006s,"SQLServer: M to M relation, by using an additional Triples Map","Tests, M to M relations, by using an additional Triples Map",json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0004u,"MySQL: three tables, one primary key, one foreign key",Test the translation of database type codes to IRIs,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false

@@ -2,9 +2,9 @@
 
 **Title**: Missing JSON value
 
-**Description**: Handle missing JSON value in rml:reference
+**Description**: Tests that a reference to a missing JSON key gives no value (NULL), so its term map generates no term
 
-**Error expected?** Yes
+**Error expected?** No
 
 **Input**
 ```
@@ -39,6 +39,11 @@
   rml:subjectMap <http://example.com/base/#NameSubjectMap> .
 
 <http://example.com/base/#NameSubjectMap> rml:template "http://example.com/{$.Name}" .
+
+```
+
+**Output**
+```
 
 ```
 

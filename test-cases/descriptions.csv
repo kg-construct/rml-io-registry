@@ -5,13 +5,13 @@ default","Output
 2","Output
 3",Comment
 RMLIOREGTC0001a,Access CSV file and read column value,Access CSV file in a RML Logical Source,no,,,,,,
-RMLIOREGTC0001b,Missing CSV column,Handle missing CSV column in rml:reference,yes,,,,,,
+RMLIOREGTC0001b,Missing CSV column,"Tests that a reference to a missing CSV column gives no value (NULL), so its term map generates no term",no,,,,,,
 RMLIOREGTC0002a,Access JSON file and a JSON value,Access JSON file in a RML Logical Source,no,,,,,,
-RMLIOREGTC0002b,Missing JSON value,Handle missing JSON value in rml:reference,yes,,,,,,
+RMLIOREGTC0002b,Missing JSON value,"Tests that a reference to a missing JSON key gives no value (NULL), so its term map generates no term",no,,,,,,
 RMLIOREGTC0002c,Invalid JSONpath,Handle invalid JSONPath (unparseable),yes,,,,,,
 RMLIOREGTC0002d,JSON null,Skip JSON null values,no,,,,,,
 RMLIOREGTC0003a,Access XML file and XML value,Access XML file in a RML Logical Source,no,,,,,,
-RMLIOREGTC0003b,Missing XML value,Handle missing XML value in rml:reference,yes,,,,,,
+RMLIOREGTC0003b,Missing XML value,"Tests that a reference to a missing XML element gives no value (NULL), so its term map generates no term",no,,,,,,
 RMLIOREGTC0003c,Invalid XPath expression,Handle invalid XPath (unparseable),yes,,,,,,
 RMLIOREGTC0003d,XML Namespace,Handle XML namespaces in expressions,no,,,,,,
 RMLIOREGTC0003e,XML attributes selection,Test generation of triples with selected XML attributes,no,,,,,,
