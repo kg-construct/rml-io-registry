@@ -1,8 +1,8 @@
 ## RMLIOREGTC0004h
 
-**Title**: MySQL: Two columns mapping, delimited identifiers referenced as regular identifiers
+**Title**: MySQL: Two columns mapping, regular identifiers referenced as delimited identifiers
 
-**Description**: Tests the presence of delimited identifiers referenced as regular identifiers. Within rml:template ID is ok, but Name is not
+**Description**: Tests the presence of regular identifiers referenced as delimited identifiers. Within rml:template ID is ok, but Name is not
 
 **Error expected?** Yes
 
