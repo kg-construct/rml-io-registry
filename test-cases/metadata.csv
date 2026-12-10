@@ -1,6 +1,6 @@
 ID,title,description,specification,mapping,input_format1,input_format2,input_format3,output_format1,output_format2,output_format3,input1,input2,input3,output1,output2,output3,error
 RMLIOREGTC0006a,Access SQLServer database and column,Access a SQLServer database with D2RQ,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
-RMLIOREGTC0005h,"PostgreSQL: Two columns mapping, delimited identifiers referenced as regular identifiers","Tests the presence of delimited identifiers referenced as regular identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
+RMLIOREGTC0005h,"PostgreSQL: Two columns mapping, regular identifiers referenced as delimited identifiers","Tests the presence of regular identifiers referenced as delimited identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0004p,MySQL: Unnamed column in a logical table,Test a logical table with unnamed column.,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0012g,CSVW tabs,TSV tabs,json,mapping.ttl,text/tab-separated-values,,,application/n-quads,,,student.tsv,,,output.nq,,,false
 RMLIOREGTC0012h,CSVW BOM,BOM value in CSV,json,mapping.ttl,text/csv,,,application/n-quads,,,data.csv,,,output.nq,,,false
@@ -12,7 +12,6 @@ RMLIOREGTC0003b,Missing XML value,Handle missing XML value in rml:reference,json
 RMLIOREGTC0005b,Missing PostgreSQL column,Handle missing PostgreSQL column in rml:reference,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0012c,CSVW delimiter,Use tab as delimiter for CSV file,json,mapping.ttl,text/csv,,,application/n-quads,,,student.csv,,,output.nq,,,false
 RMLIOREGTC0004a,Access MySQL database and column,Access a MySQL database with D2RQ,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
-RMLIOREGTC0006h,"SQLServer: Two columns mapping, delimited identifiers referenced as regular identifiers","Tests the presence of delimited identifiers referenced as regular identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0004z,"MySQL: Table with datatypes, binary column",Tests the rml:termType and datatype conversions: binary,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0004b,Missing MySQL column,Handle missing MySQL column in rml:reference,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0006d,SQLServer table invalid,Handle invalid table for SQLServer,json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
@@ -56,7 +55,7 @@ RMLIOREGTC0005a,Access PostgreSQL database and column,Access a PostgreSQL databa
 RMLIOREGTC0001b,Missing CSV column,Handle missing CSV column in rml:reference,json,mapping.ttl,text/csv,,,,,,student.csv,,,,,,true
 RMLIOREGTC0003a,Access XML file and XML value,Access XML file in a RML Logical Source,json,mapping.ttl,application/xml,,,application/n-quads,,,student.xml,,,output.nq,,,false
 RMLIOREGTC0004c,MySQL NULL,Handle MySQL NULL value,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
-RMLIOREGTC0004h,"MySQL: Two columns mapping, delimited identifiers referenced as regular identifiers","Tests the presence of delimited identifiers referenced as regular identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
+RMLIOREGTC0004h,"MySQL: Two columns mapping, regular identifiers referenced as delimited identifiers","Tests the presence of regular identifiers referenced as delimited identifiers. Within rml:template ID is ok, but Name is not",json,mapping.ttl,application/sql,,,,,,resource.sql,,,,,,true
 RMLIOREGTC0006k,"SQLServer: Two columns mapping, SQL Version identifier",Tests the presence of a SQL Version identifier ,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0004t,MySQL: Default mapping,Tests the generation of a default mapping for tables without a primary key.,json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
 RMLIOREGTC0005s,"PostgreSQL: M to M relation, by using an additional Triples Map","Tests, M to M relations, by using an additional Triples Map",json,mapping.ttl,application/sql,,,application/n-quads,,,resource.sql,,,output.nq,,,false
